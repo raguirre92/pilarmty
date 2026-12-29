@@ -68,7 +68,7 @@ export function HomePage({ locale }: { locale: Locale }) {
             </div>
             <div className="hero-media" data-parallax="0.08">
               <Image
-                src="/images/church-community.webp"
+                src="/images/pilar-2026/inicio-congregacion.webp"
                 alt={
                   locale === "es"
                     ? "Comunidad de Iglesia Pilar reunida"

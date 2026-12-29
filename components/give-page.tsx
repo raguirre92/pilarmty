@@ -205,11 +205,11 @@ export function GivePage({ locale }: { locale: Locale }) {
 
               <div className="about-page-hero-media give-hero-media" data-parallax="0.05">
                 <Image
-                  src="/images/wix/visit/comunidad.webp"
+                  src="/images/pilar-2026/dar.webp"
                   alt={
                     locale === "es"
-                      ? "Personas de Iglesia Pilar compartiendo en comunidad"
-                      : "People from Iglesia Pilar sharing in community"
+                      ? "Persona sirviendo en una reunión de Iglesia Pilar"
+                      : "Person serving during a gathering of Iglesia Pilar"
                   }
                   fill
                   priority

@@ -50,7 +50,7 @@ type CatalogItem =
     };
 
 const resourceImages = {
-  hero: "/images/wix/visit/biblia.webp"
+  hero: "/images/pilar-2026/inicio-biblia.webp"
 };
 
 function getLatestTeaching(teachings: Teaching[]) {

@@ -107,7 +107,7 @@ const esPages: Record<string, PageContent> = {
     intro: [
       "Únete a nuestros servicios que tenemos a lo largo de la semana y aprovecha estas oportunidades para juntos adorar a nuestro Dios, recordarnos el evangelio, orar los unos por los otros y tener comunidad."
     ],
-    heroImage: "/images/wix/visit/hero.webp",
+    heroImage: "/images/pilar-2026/visitanos-hero.webp",
     sections: [
       {
         title: "Reunión General",
@@ -145,11 +145,11 @@ const esPages: Record<string, PageContent> = {
           ["convivimos", "comunidad"]
         ],
         images: [
-          "/images/wix/visit/cantamos.webp",
-          "/images/wix/visit/oramos.webp",
-          "/images/wix/visit/biblia.webp",
-          "/images/wix/visit/ninos.webp",
-          "/images/wix/visit/comunidad.webp"
+          "/images/pilar-2026/visitanos-cantamos.webp",
+          "/images/pilar-2026/visitanos-oramos.webp",
+          "/images/pilar-2026/visitanos-palabra.webp",
+          "/images/pilar-2026/visitanos-ninos.webp",
+          "/images/pilar-2026/visitanos-convivencia.webp"
         ]
       },
       {
@@ -266,7 +266,7 @@ const enPages: Record<string, PageContent> = {
     intro: [
       "Join us for our services throughout the week and take advantage of these opportunities to worship our God together, remember the gospel, pray for one another, and build community."
     ],
-    heroImage: "/images/wix/visit/hero.webp",
+    heroImage: "/images/pilar-2026/visitanos-hero.webp",
     sections: [
       {
         title: "Sunday Service",
@@ -304,11 +304,11 @@ const enPages: Record<string, PageContent> = {
           ["together", "community"]
         ],
         images: [
-          "/images/wix/visit/cantamos.webp",
-          "/images/wix/visit/oramos.webp",
-          "/images/wix/visit/biblia.webp",
-          "/images/wix/visit/ninos.webp",
-          "/images/wix/visit/comunidad.webp"
+          "/images/pilar-2026/visitanos-cantamos.webp",
+          "/images/pilar-2026/visitanos-oramos.webp",
+          "/images/pilar-2026/visitanos-palabra.webp",
+          "/images/pilar-2026/visitanos-ninos.webp",
+          "/images/pilar-2026/visitanos-convivencia.webp"
         ]
       },
       {
@@ -980,11 +980,11 @@ function AboutPage({ locale }: { locale: Locale }) {
             </div>
             <div className="about-page-hero-media" data-parallax="0.05">
               <Image
-                src="/images/wix/about/huajuco.webp"
+                src="/images/pilar-2026/conocenos-congregacion.webp"
                 alt={
                   locale === "es"
-                    ? "Vista del Cañón del Huajuco"
-                    : "View of Huajuco Canyon"
+                    ? "Congregación de Iglesia Pilar escuchando la enseñanza"
+                    : "Iglesia Pilar congregation listening to the teaching"
                 }
                 fill
                 priority
@@ -998,7 +998,7 @@ function AboutPage({ locale }: { locale: Locale }) {
           <div className="container about-pastor-card" data-reveal>
             <div className="about-pastor-image">
               <Image
-                src="/images/wix/about/sergio.webp"
+                src="/images/pilar-2026/conocenos-pastor.webp"
                 alt={
                   locale === "es"
                     ? "Sergio González, Pastor Principal de Iglesia Pilar"

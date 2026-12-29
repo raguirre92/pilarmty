@@ -11,8 +11,8 @@ import { getCommunities } from "@/lib/content";
 import type { Locale } from "@/lib/types";
 
 const communityImages = {
-  hero: "/images/wix/visit/comunidad.webp",
-  prayer: "/images/wix/visit/oramos.webp"
+  hero: "/images/pilar-2026/comunidades-hero.webp",
+  prayer: "/images/pilar-2026/comunidades-oracion.webp"
 };
 
 const copy = {

@@ -14,7 +14,7 @@ const communities: Record<Locale, Community[]> = {
       ctaLabel: "Más información",
       ctaUrl: "#unirme",
       sortOrder: 1,
-      image: "/images/wix/visit/comunidad.webp",
+      image: "/images/pilar-2026/comunidades-convivencia.webp",
       imageAlt: "Comunidad Sur de Iglesia Pilar"
     }
   ],
@@ -31,7 +31,7 @@ const communities: Record<Locale, Community[]> = {
       ctaLabel: "More information",
       ctaUrl: "#unirme",
       sortOrder: 1,
-      image: "/images/wix/visit/comunidad.webp",
+      image: "/images/pilar-2026/comunidades-convivencia.webp",
       imageAlt: "Pilar Church South Community"
     }
   ]

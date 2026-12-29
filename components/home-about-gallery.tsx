@@ -80,7 +80,7 @@ export function HomeAboutGallery({ locale }: { locale: Locale }) {
         data-card-parallax="-0.03"
       >
         <Image
-          src="/images/wix/home/about-left.webp"
+          src="/images/pilar-2026/inicio-oracion.webp"
           alt={
             locale === "es"
               ? "Iglesia Pilar reunida en comunidad"
@@ -92,7 +92,7 @@ export function HomeAboutGallery({ locale }: { locale: Locale }) {
       </div>
       <div className="home-about-photo home-about-photo-featured">
         <Image
-          src="/images/wix/home/about-center.jpg"
+          src="/images/pilar-2026/inicio-predicacion.webp"
           alt={
             locale === "es"
               ? "Enseñanza bíblica en Iglesia Pilar"
@@ -107,7 +107,7 @@ export function HomeAboutGallery({ locale }: { locale: Locale }) {
         data-card-parallax="0.03"
       >
         <Image
-          src="/images/wix/home/about-right.webp"
+          src="/images/pilar-2026/inicio-biblia.webp"
           alt={
             locale === "es"
               ? "Lectura y discipulado en Iglesia Pilar"

@@ -11,7 +11,7 @@ export async function HomeCommunitiesSection({ locale }: { locale: Locale }) {
     slug: "comunidad-sur",
     name: "Comunidad Sur",
     label: locale === "es" ? "Comunidad misional" : "Missionary community",
-    image: "/images/wix/visit/comunidad.webp",
+    image: "/images/pilar-2026/comunidades-convivencia.webp",
     imageAlt: locale === "es" ? "Comunidad Sur de Iglesia Pilar" : "Pilar Church South Community"
   }];
 
@@ -56,7 +56,7 @@ export async function HomeCommunitiesSection({ locale }: { locale: Locale }) {
             >
               <div className="home-community-image">
                 <Image
-                  src={community.image || "/images/wix/visit/comunidad.webp"}
+                  src={community.image || "/images/pilar-2026/comunidades-convivencia.webp"}
                   alt={community.imageAlt || community.name}
                   fill
                   sizes="(max-width: 719px) calc(100vw - 32px), 50vw"
