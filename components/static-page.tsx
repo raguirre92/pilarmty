@@ -149,7 +149,7 @@ const esPages: Record<string, PageContent> = {
           "/images/pilar-2026/visitanos-oramos.webp",
           "/images/pilar-2026/visitanos-palabra.webp",
           "/images/pilar-2026/visitanos-ninos.webp",
-          "/images/pilar-2026/visitanos-convivencia.webp"
+          "/images/wix/home/about-left.webp"
         ]
       },
       {
@@ -308,7 +308,7 @@ const enPages: Record<string, PageContent> = {
           "/images/pilar-2026/visitanos-oramos.webp",
           "/images/pilar-2026/visitanos-palabra.webp",
           "/images/pilar-2026/visitanos-ninos.webp",
-          "/images/pilar-2026/visitanos-convivencia.webp"
+          "/images/wix/home/about-left.webp"
         ]
       },
       {
@@ -705,7 +705,7 @@ function VisitPage({
           moments={gatheringMoments}
         />
 
-        <HomeCommunitiesSection locale={locale} />
+        <HomeCommunitiesSection locale={locale} variant="visit" />
 
         <UpcomingEventsSection locale={locale} />
 

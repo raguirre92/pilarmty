@@ -2096,6 +2096,9 @@ h3 em {
   font-size: clamp(40px, 4vw, 52px);
 }
 
+.contact-grid > div:first-child { --contact-photo: url("/images/pilar-2026/contacto-biblia-libreta.webp"); }
+.static-contact > div:first-child { --contact-photo: url("/images/wix/home/about-right.webp"); }
+
 .contact-grid > div:first-child,
 .static-contact > div:first-child {
   display: flex;
@@ -2111,7 +2114,7 @@ h3 em {
       rgba(174, 181, 146, 0.92) 52%,
       rgba(174, 181, 146, 0.42) 100%
     ),
-    url("/images/pilar-2026/contacto-biblia-libreta.webp") center bottom / cover no-repeat;
+    var(--contact-photo) center bottom / cover no-repeat;
   color: var(--navy);
 }
 
@@ -2141,7 +2144,7 @@ h3 em {
       rgba(174, 181, 146, 0.92) 52%,
       rgba(20, 37, 52, 0.55) 100%
     ),
-    url("/images/pilar-2026/contacto-biblia-libreta.webp") center bottom / cover no-repeat;
+    var(--contact-photo) center bottom / cover no-repeat;
   color: var(--navy);
 }
 

@@ -5,7 +5,7 @@ import { getCommunities } from "@/lib/content";
 import { localePath } from "@/lib/site";
 import type { Locale } from "@/lib/types";
 
-export async function HomeCommunitiesSection({ locale }: { locale: Locale }) {
+export async function HomeCommunitiesSection({ locale, variant = "home" }: { locale: Locale; variant?: "home" | "visit" }) {
   const managedCommunities = await getCommunities(locale);
   const communities = managedCommunities.length ? managedCommunities : [{
     slug: "comunidad-sur",
@@ -14,6 +14,10 @@ export async function HomeCommunitiesSection({ locale }: { locale: Locale }) {
     image: "/images/pilar-2026/comunidades-convivencia.webp",
     imageAlt: locale === "es" ? "Comunidad Sur de Iglesia Pilar" : "Pilar Church South Community"
   }];
+
+  const communityPhoto = variant === "visit"
+    ? "/images/pilar-2026/visitanos-comunidad.webp"
+    : "/images/pilar-2026/comunidades-convivencia.webp";
 
   return (
     <section className="section home-communities-section">
@@ -56,8 +60,8 @@ export async function HomeCommunitiesSection({ locale }: { locale: Locale }) {
             >
               <div className="home-community-image">
                 <Image
-                  src={community.image || "/images/pilar-2026/comunidades-convivencia.webp"}
-                  alt={community.imageAlt || community.name}
+                  src={community.slug === "comunidad-sur" ? communityPhoto : community.image || communityPhoto}
+                  alt={community.slug === "comunidad-sur" ? (locale === "es" ? "Personas de Iglesia Pilar reunidas en comunidad" : "People from Iglesia Pilar gathered in community") : community.imageAlt || community.name}
                   fill
                   sizes="(max-width: 719px) calc(100vw - 32px), 50vw"
                 />

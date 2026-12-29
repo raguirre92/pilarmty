@@ -50,7 +50,7 @@ type CatalogItem =
     };
 
 const resourceImages = {
-  hero: "/images/pilar-2026/inicio-biblia.webp"
+  hero: "/images/wix/about/palabra.webp"
 };
 
 function getLatestTeaching(teachings: Teaching[]) {
