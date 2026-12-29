@@ -998,7 +998,7 @@ function AboutPage({ locale }: { locale: Locale }) {
           <div className="container about-pastor-card" data-reveal>
             <div className="about-pastor-image">
               <Image
-                src="/images/pilar-2026/conocenos-pastor.webp"
+                src="/images/wix/about/sergio.webp"
                 alt={
                   locale === "es"
                     ? "Sergio González, Pastor Principal de Iglesia Pilar"
